@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Microsoft_DevOps/1.0.0": {
+        "runtime": {
+          "Microsoft_DevOps.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Microsoft_DevOps/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
